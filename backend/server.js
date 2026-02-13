@@ -12,7 +12,9 @@ const app = express();
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'http://192.168.8.128:3000'
+    'http://localhost:3000',
+    'http://192.168.8.128:3000',
+    'http://54.167.25.120:3000'
   ],
   methods: ['GET', 'POST'],
   allowedHeaders: ['Content-Type', 'Authorization'],

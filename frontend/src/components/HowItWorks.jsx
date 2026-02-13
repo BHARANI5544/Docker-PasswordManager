@@ -1,4 +1,3 @@
-git config --global user.email "bharanidharan5544@gmail.com" && git config --global user.name "Bharani-dharan-K"import React from 'react';
 import '../styles/HowItWorks.css'; // Import your CSS file for styling
 
 const HowItWorks = () => {
